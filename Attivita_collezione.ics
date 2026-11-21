@@ -1,0 +1,201 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Contratto Collezionista//IT
+CALSCALE:GREGORIAN
+BEGIN:VEVENT
+UID:f2a263fa-c244-40b7-b021-ebc5fa73d336@contratto
+DTSTAMP:20261120T111526Z
+DTSTART;VALUE=DATE:20261121
+SUMMARY:Spedizioni Vinted da completare
+DESCRIPTION:Daredevil (4 cartonati\, account Alessandro)\, Absolute Wonder Woman #18\, Transformers + G.I. Joe: controlla le scadenze su Vinted.
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-PT15H
+DESCRIPTION:Spedizioni Vinted da completare
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:e8b055fa-dba3-4cb2-ab8a-59a6666565a9@contratto
+DTSTAMP:20261120T111526Z
+DTSTART;VALUE=DATE:20261121
+SUMMARY:Ricarica il registro nel Gem di Gemini
+DESCRIPTION:Carica l'ultima versione di Registro_acquisti_2026-2027.xlsx nel Gem.
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-PT15H
+DESCRIPTION:Ricarica il registro nel Gem di Gemini
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:6b199ab7-9025-4c7d-9133-b1ca82b9aeb1@contratto
+DTSTAMP:20261120T111526Z
+DTSTART;VALUE=DATE:20261122
+SUMMARY:Date di arrivo del magazzino iniziale
+DESCRIPTION:Comunica a Claude quando hai messo in vendita Youngblood #5 E-H\, Avengelyne #1 A\, Batman #14 A e H (colonna Arrivato il).
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-PT15H
+DESCRIPTION:Date di arrivo del magazzino iniziale
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:39dd6f35-ea6f-489c-8941-ee4346bdd904@contratto
+DTSTAMP:20261120T111526Z
+DTSTART;VALUE=DATE:20261123
+SUMMARY:Scadenza Vinted: lotto Battle Beast + Invincible (ore 10:00)
+DESCRIPTION:Verifica che sia partito.
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-PT15H
+DESCRIPTION:Scadenza Vinted: lotto Battle Beast + Invincible (ore 10:00)
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:32afdc38-d0ff-49a5-b20b-5df197e1010f@contratto
+DTSTAMP:20261120T111526Z
+DTSTART;VALUE=DATE:20261124
+SUMMARY:Scadenza Vinted: Energon e lotto This Ends Tonight + Avengelyne (ore 10:00)
+DESCRIPTION:Verifica che siano partiti.
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-PT15H
+DESCRIPTION:Scadenza Vinted: Energon e lotto This Ends Tonight + Avengelyne (ore 10:00)
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:42dc63ff-8701-4c08-9e2e-53977f30b425@contratto
+DTSTAMP:20261120T111526Z
+DTSTART;VALUE=DATE:20261125
+SUMMARY:Scadenza Vinted: Nightwing #141 (ore 11:59)
+DESCRIPTION:Verifica che sia partito.
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-PT15H
+DESCRIPTION:Scadenza Vinted: Nightwing #141 (ore 11:59)
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:ccf30eb3-c58b-4247-8aed-6a3364ad5529@contratto
+DTSTAMP:20261120T111526Z
+DTSTART;VALUE=DATE:20261128
+SUMMARY:Verifiche Allegato B e contratto (entro 30/11)
+DESCRIPTION:Annulla DC K.O. #4 su HoVistoCose\; verifica Batman: Un Nuovo Inizio\; volumi da verificare (Sin City #6-7\, Criminal Pocket #1\, PK -3 regular)\; estrazione testate e Allegato A con Claude Code.
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-PT15H
+DESCRIPTION:Verifiche Allegato B e contratto (entro 30/11)
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:11a77732-c20f-4c07-bbce-52858198dd67@contratto
+DTSTAMP:20261120T111526Z
+DTSTART;VALUE=DATE:20261130
+SUMMARY:Saldo Vinted ed eBay al 30/11
+DESCRIPTION:Manda a Claude gli screenshot del saldo (disponibile + in sospeso) di entrambi gli account Vinted e di eBay. Chiusura Allegato B.
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-PT15H
+DESCRIPTION:Saldo Vinted ed eBay al 30/11
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:954c3d73-9a19-4d6c-bd72-faba699aefc7@contratto
+DTSTAMP:20261120T111526Z
+DTSTART;VALUE=DATE:20261201
+SUMMARY:Report mercato variant (automatico\, 7:41)
+DESCRIPTION:Leggi il report\; da oggi valgono le nuove regole (vendite nel foglio Vendite\, prelievi non registrati).
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-PT15H
+DESCRIPTION:Report mercato variant (automatico\, 7:41)
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:fba3495e-e03f-4338-a18b-c94cb14319ca@contratto
+DTSTAMP:20261120T111526Z
+DTSTART;VALUE=DATE:20261202
+SUMMARY:Saldo HoVistoCose e preordini
+DESCRIPTION:Paga il saldo (409\,85 €) e manda la conferma a Claude. Preordini: report + tabella e domande a Gemini + budget rivendita impegnato. Porta il registro aggiornato.
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-PT15H
+DESCRIPTION:Saldo HoVistoCose e preordini
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:3e3bd7b9-02c2-4417-8b43-56c4f139a3d3@contratto
+DTSTAMP:20261120T111526Z
+DTSTART;VALUE=DATE:20261205
+SUMMARY:Riepilogo di novembre al board
+DESCRIPTION:Invia a Claude e Gemini il registro aggiornato e il riepilogo di novembre.
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-PT15H
+DESCRIPTION:Riepilogo di novembre al board
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:3dfb23fb-8468-4b41-a6b2-f74792a55102@contratto
+DTSTAMP:20261120T111526Z
+DTSTART;VALUE=DATE:20261207
+SUMMARY:Registra le vendite della settimana nel foglio Vendite
+DESCRIPTION:Una riga per articolo\; per le variant l'ID RIV\, N. albo e cover artist.
+RRULE:FREQ=WEEKLY;BYDAY=MO;UNTIL=20270531T000000Z
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-PT15H
+DESCRIPTION:Registra le vendite della settimana nel foglio Vendite
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:418d7103-da84-43c4-8071-509bc18f99ba@contratto
+DTSTAMP:20261120T111526Z
+DTSTART;VALUE=DATE:20270101
+SUMMARY:Report mercato variant (automatico) + controllo
+DESCRIPTION:Leggi il report del 1° del mese.
+RRULE:FREQ=MONTHLY;BYMONTHDAY=1;UNTIL=20270531T000000Z
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-PT15H
+DESCRIPTION:Report mercato variant (automatico) + controllo
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:db2a1fe3-625c-42dc-9959-701e83093f68@contratto
+DTSTAMP:20261120T111526Z
+DTSTART;VALUE=DATE:20270102
+SUMMARY:Preordini HoVistoCose
+DESCRIPTION:Report + tabella per Gemini + budget rivendita\; registro aggiornato a Claude.
+RRULE:FREQ=MONTHLY;BYMONTHDAY=2;UNTIL=20270531T000000Z
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-PT15H
+DESCRIPTION:Preordini HoVistoCose
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:b0d0e17b-d93d-4cec-b406-12d174260d43@contratto
+DTSTAMP:20261120T111526Z
+DTSTART;VALUE=DATE:20270105
+SUMMARY:Riepilogo mensile al board
+DESCRIPTION:Invia a Claude e Gemini il riepilogo del mese precedente.
+RRULE:FREQ=MONTHLY;BYMONTHDAY=5
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-PT15H
+DESCRIPTION:Riepilogo mensile al board
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:2dfdda56-d9ff-4df5-93e5-7efd5b231c96@contratto
+DTSTAMP:20261120T111526Z
+DTSTART;VALUE=DATE:20270531
+SUMMARY:Verifica finale esperimento rivendita
+DESCRIPTION:Ricavi rivendita dic-mag >= spesa + 20%? Decisione del board.
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-PT15H
+DESCRIPTION:Verifica finale esperimento rivendita
+END:VALARM
+END:VEVENT
+END:VCALENDAR
