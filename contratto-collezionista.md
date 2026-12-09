@@ -1,6 +1,6 @@
 # Contratto da Collezionista di Fumetti — 2027
 
-*Versione 1.10 — 21 novembre 2026 (le modifiche della 1.3 restano in attesa della verifica dell'Allegato A; l'Allegato B si chiude il 30 novembre 2026)*
+*Versione 1.13 — 9 dicembre 2026 (la 1.3 è stata rivista e approvata il 28 novembre 2026; l'Allegato B si è chiuso il 30 novembre 2026)*
 
 Io, **Salvatore**, giuro di rispettare e onorare il seguente contratto per quanto riguarda gli acquisti e le altre acquisizioni di fumetti fisici, d'ora in avanti chiamati "collezionare".
 
@@ -36,7 +36,8 @@ I miei obiettivi nel collezionare fumetti sono…
 
 **Nucleo primario** — da completare per intero; ha la precedenza su tutto il resto:
 - **Marvel:** X-Men, Avengers, Spider-Man, Thor, Iron Man, Hulk, Fantastic Four
-- **X-Men** comprende le testate principali (*Uncanny X-Men*, *X-Men*) e **solo** questi spin-off: *New Mutants*, *X-Factor* (compresa la serie di Peter David del 2005), *X-Force*, *Uncanny X-Force* (2010-2012), *Excalibur*, *Generation X*, *Cable*, *X-Man*, *X-Treme X-Men*, *New X-Men* (Academy X / Young X-Men), *Astonishing X-Men*, *X-Men Legacy*, *Wolverine and the X-Men* (fino ad AvX).
+- **X-Men** comprende le testate principali (*Uncanny X-Men*, *X-Men*) e **solo** questi spin-off: *New Mutants*, *X-Factor* (compresa la serie di Peter David del 2005), *X-Force*, *Uncanny X-Force* (2010-2012), *Excalibur*, *Generation X*, *Cable*, *X-Man*, *X-Treme X-Men*, *New X-Men* (Academy X / Young X-Men), *Astonishing X-Men*, *X-Men Legacy*, *Wolverine and the X-Men* (fino ad AvX), *Cloak & Dagger* (vedi sotto).
+- ***Cloak & Dagger*** (dalla versione 1.13): solo le serie dedicate, fino al confine Marvel (novembre 2012): la miniserie del 1983, la serie del 1985-87, le storie in *Strange Tales* (vol. 2, 1987-88) e *The Mutant Misadventures of Cloak and Dagger* (1988-91), nell'edizione italiana già posseduta. Prima di acquistare i prossimi numeri mancanti comunico al board il numero degli albi mancanti e il costo stimato per completare l'edizione.
 
 **Nucleo secondario** — colleziono a volte, solo run e cicli che mi interessano, in edizione completa:
 - **Marvel:** Captain America, Daredevil, Difensori, Doctor Strange, Wolverine, Punisher, Ghost Rider, Saghe cosmiche (Silver Surfer, Thanos e le saghe dell'Infinito, Kree-Skrull, Annihilation)
@@ -53,6 +54,8 @@ Questo elenco è chiuso: dopo la firma, ogni nuova testata va approvata dal boar
 **2. Image Classic**
 …collezionare l'universo Image dei fondatori pubblicato tra il **1992 e il 1998**, fino al passaggio di WildStorm alla DC.
 
+Image Classic comprende tutto ciò che è stato pubblicato con il marchio Image e con le etichette degli studi dei fondatori (per esempio Homage) tra il 1992 e il 1998, fino al passaggio di WildStorm alla DC. *(Chiarimento della versione 1.13: vi rientra, per esempio, Astro City vol. 1 e vol. 2 fino al passaggio alla DC.)*
+
 **3. Gli autori**
 …avere una copertura completa di alcuni autori che seguo nel tempo:
 
@@ -60,6 +63,7 @@ Questo elenco è chiuso: dopo la firma, ogni nuova testata va approvata dal boar
 - **Chris Claremont** e **John Byrne**, entro i confini del nucleo
 - **Jonathan Hickman**: *Fantastic Four* (già nel nucleo) e, come eccezione nominativa, *Avengers* e *New Avengers* fino a *Secret Wars* (2012-2015)
 - **Daniel Warren Johnson**: le opere pubblicate da Image
+- **Garth Ennis** (dalla versione 1.13): solo queste opere, come eccezione nominativa chiusa: *Preacher* (già completo); *Hellblazer*, solo la run di Ennis nell'edizione Planeta-De Agostini; *Punisher MAX*, solo la run di Ennis, fino al completamento nell'edizione già posseduta. Ogni altra opera di Ennis (*The Boys*, *Hitman*, ecc.) va sottoposta al board. Prima del prossimo acquisto di *Hellblazer* o *Punisher MAX* comunico al board l'elenco esatto dei numeri e volumi mancanti e il costo totale stimato per il completamento.
 
 **4. Indie e underground anni '80-'90**
 …collezionare: il Mignolaverse (Hellboy e serie collegate) nell'edizione Star Comics in corso, *Sin City*, *Madman*, *Concrete*.
@@ -75,12 +79,17 @@ Questo elenco è chiuso: dopo la firma, ogni nuova testata va approvata dal boar
 
 ### Eccezioni al confine temporale
 
-- **X-Men dopo il 2012:** escluso il periodo 2013-2018 (salvo le run dell'Allegato A).
+- **X-Men dopo il 2012:** escluso il periodo 2013-2018 (salvo le run a cavallo del confine).
   - **Krakoa** (da *House of X* #1, uscito il 24 luglio 2019, a *X-Men* #35 / *Uncanny X-Men* #700, uscito il 5 giugno 2024): **solo le serie principali**: *House of X* e *Powers of X*; *X-Men* (vol. 5, Hickman, 2019-2021) e *X-Men* (vol. 6, 2021-2024); le serie principali degli eventi: *X of Swords* (i tre volumi *Creation*, *Stasis*, *Destruction*), *Inferno*, *A.X.E.: Judgment Day*, *Sins of Sinister* (one-shot), *Fall of the House of X* e *Rise of the Powers of X*. Esclusi gli spin-off e i tie-in pubblicati fuori da queste serie.
   - **Dopo Krakoa** (da luglio 2024): solo *X-Men* (vol. 7, dal #1 del 10 luglio 2024) e *Uncanny X-Men* (vol. 6, dal #1 del 7 agosto 2024). Escluse le altre serie di *From the Ashes*, salvo le miniserie di Magik.
 - **Magik:** le sue miniserie, anche dopo il 2012.
 - **Hickman:** vedi obiettivo 3.
-- **Run a cavallo del confine:** le serie del nucleo già in corso prima del confine e proseguite oltre si completano fino all'ultimo numero indicato nell'Allegato A, così da non avere run tagliate a metà (linea guida 1). L'elenco è chiuso: nessuna serie iniziata dopo il confine.
+- **Run a cavallo del confine:** le serie del nucleo con il #1 prima del confine e proseguite oltre si completano fino all'ultimo numero di quel volume, così da non avere run tagliate a metà (linea guida 1). Valgono solo:
+  - per gli X-Men, le testate principali e gli spin-off dell'elenco chiuso (obiettivo 1);
+  - per le altre testate del nucleo primario, solo la serie principale della testata (per esempio *Avengers*, non *New Avengers* o *Secret Avengers*);
+  - per il nucleo secondario, solo le run che seguo: la regola copre la sola run a cavallo del confine, non le run successive dello stesso volume.
+
+  Il volume si chiude al suo ultimo numero: rilanci, nuovi volumi e serie con il #1 dopo il confine restano esclusi. I numeri decimali e speciali della serie (per esempio .1 e AU) e gli annual del volume sono inclusi solo se precedono l'ultimo numero; one-shot e speciali pubblicati a parte sono esclusi. L'Allegato A elenca, come riferimento, le serie già individuate e verificate.
 - **Absolute Batman** e **Absolute Wonder Woman** (DC, dal 2024): solo queste due serie, non il resto della linea Absolute; una sola copia, nell'edizione italiana regolare. Le variant non fanno parte della collezione: sono merce per la rivendita.
 - ***Something is Killing the Children*** (BOOM!, dal 2019): solo la serie regolare, nei volumi italiani. Gli spin-off non sono inclusi.
 - ***Dylan Dog: 40 anni di paura*** (Sergio Bonelli Editore): approvata dal board il 21/11/2026 come eccezione nominativa chiusa: solo i 41 numeri della collana (uscita settimanale, circa 8 € a numero, circa mezzo scaffale). Nessun altro titolo o speciale Bonelli entra in collezione.
@@ -152,7 +161,7 @@ Scala: **sempre / spesso / a volte / raramente / mai**.
 ### Periodi
 - **Sempre** colleziono Marvel e DC fino ad AvX e Flashpoint, secondo i confini esatti qui sotto.
 - **Sempre** colleziono Image tra il 1992 e il 1998.
-- **Mai** colleziono Marvel e DC oltre il confine, salvo le eccezioni nominative e le run dell'Allegato A.
+- **Mai** colleziono Marvel e DC oltre il confine, salvo le eccezioni nominative e le run a cavallo del confine (vedi Eccezioni e Allegato A).
 
 **Confini esatti.** I confini si misurano sulla data di copertina, perché è quella registrata nel mio database.
 - **DC:** incluso tutto ciò che ha copertina **fino a ottobre 2011** (*Flashpoint* #5 compreso), con un'unica esclusione: *Justice League* (vol. 2) #1, primo albo dei New 52. Da novembre 2011 in poi tutto escluso.
@@ -172,8 +181,8 @@ Condizione comune a tutti i formati: lo compro solo se è il formato completo pi
 
 ### Universi e marchi
 - **Sempre** colleziono l'universo Marvel classico e l'universo DC principale, entro il nucleo.
-- **Spesso** colleziono l'universo Image dei fondatori (1992-1998) e il Mignolaverse.
-- **Mai** colleziono universi alternativi e linee fuori continuity (per esempio Ultimate Marvel, Marvel MAX, *What If*, Elseworlds, DC Black Label), salvo le eccezioni nominative (Absolute) e le opere di Alan Moore.
+- **Spesso** colleziono l'universo Image dei fondatori (1992-1998, comprese le etichette degli studi dei fondatori come Homage: vedi obiettivo 2) e il Mignolaverse.
+- **Mai** colleziono universi alternativi e linee fuori continuity (per esempio Ultimate Marvel, Marvel MAX, Vertigo, *What If*, Elseworlds, DC Black Label), salvo le eccezioni nominative (Absolute), le opere di Alan Moore e le sole opere di Garth Ennis elencate nell'obiettivo 3 (*Preacher*, *Hellblazer* e *Punisher MAX*).
 - **Mai** colleziono fumetti su licenza (Star Wars, Transformers, Tartarughe Ninja e simili).
 
 ### Testate, gruppi e personaggi
@@ -189,7 +198,8 @@ Condizione comune a tutti i formati: lo compro solo se è il formato completo pi
 ### Autori
 - **Sempre** colleziono Alan Moore (tutte le opere), Chris Claremont e John Byrne (entro il nucleo).
 - **Spesso** colleziono Jonathan Hickman (*Fantastic Four* e l'eccezione *Avengers*) e Daniel Warren Johnson (opere Image).
-- **Mai** colleziono opere di questi autori che violano le altre regole (per esempio Byrne fuori dal nucleo, Daniel Warren Johnson in Marvel e DC). Unica eccezione: Alan Moore, coperto per intero.
+- **A volte** colleziono Garth Ennis, solo le opere dell'eccezione nominativa chiusa (*Preacher*, *Hellblazer* Planeta-De Agostini, *Punisher MAX*).
+- **Mai** colleziono opere di questi autori che violano le altre regole (per esempio Byrne fuori dal nucleo, Daniel Warren Johnson in Marvel e DC, Ennis fuori dall'elenco dell'obiettivo 3). Unica eccezione: Alan Moore, coperto per intero.
 
 ---
 
@@ -216,6 +226,11 @@ Voglio verificare in 6 mesi se la rivendita di variant è un'attività sostenibi
    - Mai due copie della stessa copertina.
 
    La regola nasce dall'analisi di 87 vendite (margine +31%; #1 +40%; perdite concentrate sulle copertine multiple di numeri ordinari).
+10. **Elenco chiuso artisti per la rivendita.** Sono ammesse nell'elenco chiuso le copertine variant firmate da **Gabriele Dell'Otto** e **Marco Checchetto**, entro i seguenti limiti tassativi: massimo 1 copertina per numero; massimo 2 variant per artista per ciclo mensile di preordine; divieto di acquistare variant foil o ratio incentive con costo superiore a 15,00 €, salvo i numeri #1 di nuova serie o linea e i numeri speciali (#25, #50, #75, #100 e numerazioni legacy multiple di 100). Ogni ulteriore aggiunta all'elenco richiede l'approvazione preventiva del board.
+11. **Sconti sui lotti.** Per le vendite in blocco su Vinted ed eBay si applicano i seguenti sconti massimi rispetto alla somma dei prezzi dei singoli annunci: fino a −10% per lotti di 2 albi; fino a −15% per lotti di 3 o più albi. È ammesso uno sconto fino a −20% esclusivamente nei lotti che includono almeno un albo in vendita da oltre 60 giorni. Resta a verbale come eccezione una tantum la vendita del 04/12/2026 della coppia Peach Momoko (*Friendly Neighborhood Mary Jane* #1 G + *X-Orcists* #1 G) con sconto del −19%.
+
+    **Lotti misti** (con albi con ID e albi fuori esperimento): se lo sconto complessivo del lotto rientra nei limiti sopra indicati, l'incasso si ripartisce in proporzione ai prezzi dei singoli annunci. Se invece lo sconto complessivo supera il limite, il rispetto del tetto si verifica sulla sola quota imputata agli albi con ID: questi ricevono il prezzo d'annuncio decurtato dello sconto massimo ammesso (−15%, o −20% con almeno un albo in vendita da oltre 60 giorni), mentre il residuo dell'incasso viene ripartito proporzionalmente tra gli albi fuori esperimento, purché resti loro una quota positiva (almeno 0,01 €) e non superiore al prezzo d'annuncio. Se l'incasso del lotto non basta a coprire gli albi con ID al limite massimo ammesso, si torna alla ripartizione proporzionale annotando lo sforamento. La regola si applica dal lotto L-0812-A (08/12/2026) in poi (L-0612-B resta invariato).
+12. **Limite alle variant ad alto costo.** Sui numeri ordinari è ammesso l'acquisto di al massimo 1 variant con costo d'acquisto superiore a 7,00 € per numero (compresi effetti speciali come glow-in-the-dark o foil), fatti salvi i numeri #1 di nuova serie o linea e i numeri speciali (#25, #50, #75, #100 e numerazioni legacy multiple di 100), per i quali restano fermi i limiti generali sulle ratio e foil costose.
 
 ---
 
@@ -281,12 +296,13 @@ Spese fisse già note:
 | Nov 2026 (prova) | Manga | 13,68 € | Nessun obiettivo li prevede | Chiusa |
 | Nov 2026 (prova) | *Turtles* 18-21 (lettura) | 17,10 € | Lettura non prevista; licenza esclusa | Chiusa, salvo prosecuzione della serie (decisione in sospeso) |
 | Nov 2026 (prova) | *Drago Nero* 9-11 (lettura) | 16,53 € | Lettura non prevista | Chiusa, salvo prosecuzione della serie (decisione in sospeso) |
-| Nov 2026 (prova) | *America's Comics* (Astro City, Namor) | 10,28 € | Fuori dagli obiettivi | Chiusa |
+| Nov 2026 (prova) | *America's Comics* (Astro City, Namor) | 10,28 € | Fuori dagli obiettivi | Chiusa. Annotazione del 09/12/2026 (v1.13): la quota Astro City rientra nell'obiettivo 2 dopo il chiarimento su Image Classic; l'infrazione resta per la quota Namor (albo antologico misto) |
 | Nov 2026 (prova) | *X-Factor* #107, spillato USA | 7,05 € | Formati USA ammessi: solo Epic, DC Finest, Omnibus | Chiusa |
-| Nov 2026 (prova) | *Cloak & Dagger* Play Press | 4,90 € | Fuori dagli obiettivi | Chiusa |
+| Nov 2026 (prova) | *Cloak & Dagger* Play Press | 4,90 € | Fuori dagli obiettivi | Chiusa, resta a verbale. Dalla v1.13 (09/12/2026) *Cloak & Dagger* è nell'elenco degli spin-off X-Men |
 | Nov 2026 (prova) | *Disney Villains: Ade* (lettura) | 8,90 € | Lettura non prevista; fuori dall'obiettivo 7 | Chiusa: albo da regalare, uscite successive escluse |
+| Dic 2026 (prova) | *Hellblazer* 12 e 13 (Planeta-De Agostini), eBay 09/12/2026 | 9,02 € (7,20 € + 1,82 € di spedizione ripartita) | Fuori dagli obiettivi; Universi e marchi | INFRAZIONE RIPETUTA (seconda violazione consecutiva dopo *Cloak & Dagger*): revisione dovuta, svolta con la v1.13 (eccezione nominativa chiusa su Garth Ennis). Acquisto a verbale perché precedente all'approvazione |
 
-Gli albi fuori dai confini non restano in collezione: si rivendono o si regalano (linea guida 6). Se una di queste regole viene violata di nuovo a dicembre 2026, scatta la regola delle infrazioni ripetute.
+Gli albi fuori dai confini non restano in collezione: si rivendono o si regalano (linea guida 6). Se una di queste regole viene violata di nuovo a dicembre 2026, scatta la regola delle infrazioni ripetute. *Scattata il 09/12/2026 per la regola «fuori dagli obiettivi» (Hellblazer): modifica proposta e approvata dal board con la versione 1.13.*
 
 **Registro delle versioni**
 | Versione | Data | Modifica | Approvata da |
@@ -294,7 +310,7 @@ Gli albi fuori dai confini non restano in collezione: si rivendono o si regalano
 | 1.0 | 19/10/2026 | Prima stesura (bozza) | — |
 | 1.1 | 20/10/2026 | Aggiunta la regola sui pagamenti a rate (Budget 2027) (bozza) | — |
 | 1.2 | 20/10/2026 | Correzioni richieste dal board: elenco chiuso degli spin-off X-Men; antologie DC (niente copertura cronologica); formati non di lusso; data di avvio del registro; antologie escluse dalla linea guida 6; doppioni tra antologie già possedute tollerati (linea guida 3). **Prima versione firmata.** | Claude ☑ Gemini ☑ |
-| 1.3 | 20/10/2026 | Confini esatti per data di copertina (Regole > Periodi); completamento delle run a cavallo del confine (Eccezioni e Allegato A); elenco chiuso delle serie di Krakoa e del dopo Krakoa | Claude ☐ Gemini ☐ |
+| 1.3 | 20/10/2026, rivista il 28/11/2026 | Confini esatti per data di copertina (Regole > Periodi); run a cavallo del confine con regola generale (serie del nucleo con il #1 prima del confine completate fino all'ultimo numero del volume; numeri decimali, speciali e annual solo se precedono l'ultimo numero) e Allegato A come elenco di riferimento verificato; elenco chiuso delle serie di Krakoa e del dopo Krakoa. Approvata il 28/11/2026, con la precisazione di Gemini sul nucleo secondario (solo la run a cavallo del confine) | Claude ☑ Gemini ☑ |
 | 1.4 | 16/11/2026 | Esperimento rivendita dicembre 2026 – maggio 2027: tetto separato di 200 € al mese, variant registrate al preordine, ricavi divisi per tipo, invenduto a 3 mesi, verifica con obiettivo +20%; verbale delle infrazioni di novembre | Claude ☑ Gemini ☑ |
 | 1.5 | 17/11/2026 | Preordini pre-contratto (prima del 19/10/2026) esenti dai tetti, con elenco chiuso nell'Allegato B; transizione limitata ai preordini 19/10–30/11/2026; costi delle variant pre-dicembre e pre-contratto inclusi nella valutazione dell'esperimento | Claude ☑ Gemini ☑ |
 | 1.6 | 17/11/2026 | Regola sulle variant per l'esperimento (punto 9); Allegato B compilato (chiusura il 30/11/2026); Allegato C (*PK Omnibus* #8, *Pineapple Army* #3); *Marvel Comics Presents Omnibus* vol. 1 approvato; chiarimento sul saldo HoVistoCose come «ordine»; annullamenti e doppi ordini | Claude ☑ Gemini ☑ |
@@ -302,24 +318,32 @@ Gli albi fuori dai confini non restano in collezione: si rivendono o si regalano
 | 1.8 | 17/11/2026 | Magazzino iniziale (elenco chiuso al 01/12/2026) incluso nella valutazione dell'esperimento rivendita | Claude ☑ Gemini ☑ |
 | 1.9 | 19/11/2026 | Foglio «Vendite» (una riga per articolo, ID collegato a «Rivendita articoli», commissioni e incasso netto; ricavi del Riepilogo calcolati da lì dal 01/12/2026; novembre solo storico); variant del magazzino iniziale vendute prima del 01/12/2026 escluse dall'esperimento; annullato il doppio ordine di *Absolute Wonder Woman* #25 cover E | Claude ☑ Gemini ☑ |
 | 1.10 | 21/11/2026 | *Dylan Dog: 40 anni di paura* in collezione come eccezione nominativa chiusa (41 numeri, nessun altro titolo Bonelli); *Tex Willer* e *Nathan Never* tra le letture e le spese fisse; *Disney Villains* respinto e chiuso a verbale | Claude ☑ Gemini ☑ |
+| 1.11 | 05/12/2026 | Esperimento rivendita, sulla base delle vendite del 03–04/12/2026: elenco chiuso artisti per la rivendita, Dell'Otto e Checchetto, con limiti (punto 10); tetto agli sconti sui lotti, con l'eccezione Momoko del 04/12 a verbale (punto 11); al massimo 1 variant sopra i 7,00 € per numero ordinario (punto 12). Decisione del board fuori contratto: per *Midnight X-Men* #4 (FOC 21/12/2026) si ordina al massimo la sola cover C di Skan, e solo se al 15/12 una tra *Midnight X-Men* #2 cover B o D risulta venduta a 7,50 € o più; altrimenti nessuna copia | Claude ☑ Gemini ☑ |
+| 1.12 | 08/12/2026 | Esperimento rivendita: regola di ripartizione e verifica del tetto di sconto nei lotti misti con albi con ID e albi fuori esperimento (integrazione al punto 11), applicata dal lotto L-0812-A dell'08/12/2026 | Claude ☑ Gemini ☑ |
+| 1.13 | 09/12/2026 | Revisione dovuta per infrazione ripetuta («fuori dagli obiettivi»: *Cloak & Dagger* a novembre, *Hellblazer* 12-13 a dicembre). Garth Ennis nell'obiettivo 3 come eccezione nominativa chiusa (*Preacher*, *Hellblazer* Planeta-De Agostini, *Punisher MAX*), con allineamento di Universi e marchi e Autori; chiarimento sull'obiettivo 2 (Image Classic comprende le etichette degli studi dei fondatori, per esempio Homage: Astro City in regola); *Cloak & Dagger* nell'elenco chiuso degli spin-off X-Men (serie dedicate fino al 1991, edizione italiana posseduta). Condizione per Ennis e Cloak & Dagger: elenco dei mancanti e costo di completamento al board prima del prossimo acquisto. Annotata a verbale la quota Astro City di *America's Comics* | Claude ☑ Gemini ☑ |
 
 ---
 
 ## Allegato A — Run a cavallo del confine
 
-Serie del nucleo iniziate prima del confine e proseguite oltre, che completo fino al numero indicato. L'elenco è chiuso: aggiunte o modifiche solo con l'approvazione del board.
+Serie del nucleo con il #1 prima del confine e proseguite oltre, già individuate. L'elenco è **di riferimento**, non chiuso: la regola è quella delle Eccezioni (*Run a cavallo del confine*). Una serie che soddisfa la regola vale anche se non è elencata; la aggiungo qui quando la individuo. In caso di dubbio decide il board.
 
 | Serie | Livello | Ultimo numero incluso | Copertina dell'ultimo numero |
 |---|---|---|---|
 | *Amazing Spider-Man* (vol. 1) | Primario | #700 | febbraio 2013 |
 | *Avengers* (vol. 4, Bendis) | Primario | #34 | gennaio 2013 |
-| *X-Factor* (vol. 3, Peter David) | Primario (X-Men) | #262 | fine 2013 |
-| *Uncanny X-Force* (vol. 1, Remender) | Primario (X-Men) | #35 | inizio 2013 |
-| *Wolverine and the X-Men* (vol. 1) | Primario (X-Men) | #42 | 2014 |
-| *Astonishing X-Men* (vol. 3) | Primario (X-Men) | #68 | 2013 |
-| *Daredevil* (vol. 3, Waid) | Secondario | #36 | 2014 |
+| *X-Men* (vol. 3) | Primario (X-Men) | #41 | aprile 2013 |
+| *X-Treme X-Men* (vol. 2) | Primario (X-Men) | #13 | 2013 (uscita 10/04/2013) |
+| *Uncanny X-Force* (vol. 1, Remender) | Primario (X-Men) | #35 | febbraio 2013 |
+| *X-Factor* (vol. 3, Peter David) | Primario (X-Men) | #262 | novembre 2013 |
+| *Astonishing X-Men* (vol. 3) | Primario (X-Men) | #68 | dicembre 2013 |
+| *Wolverine and the X-Men* (vol. 1) | Primario (X-Men) | #42 (compreso il #27AU) | aprile 2014 |
+| *Daredevil* (vol. 3, Waid) | Secondario (run seguita) | #36 | aprile 2014 |
+| *Wolverine* (vol. 4) | Secondario, solo se seguo la run | #317 | febbraio 2013 |
+| *Defenders* (vol. 4, Fraction) | Secondario, solo se seguo la run | #12 | gennaio 2013 |
+| *Captain America and Black Widow* | Secondario, solo se seguo la run | #640 | febbraio 2013 |
 
-*Numeri e date da verificare sul database prima della firma della versione 1.3. Se il database trova altre serie del nucleo nella stessa situazione, vanno proposte al board, non aggiunte d'ufficio.*
+*Verifica del 28/11/2026 su database, ComicVine e fonti web. Per Amazing Spider-Man sono inclusi il #699.1 (febbraio 2013) e non i #700.1–700.5 (2014). Rientrano già nella regola di dicembre 2012, senza bisogno dell'allegato: Uncanny X-Men (vol. 2) #20, Mighty Thor #22, FF #23, Invincible Iron Man #527.*
 
 ---
 
@@ -371,7 +395,7 @@ Io, Salvatore, giuro di rispettare tutti i termini sopra descritti.
 Firma: ______________________ il ____ / ____ / ________
 
 Versione 1.2 approvata dal board il 20/10/2026: Claude ☑  Gemini ☑
-Versione 1.3: Claude ☐  Gemini ☐
+Versione 1.3 (rivista) approvata dal board il 28/11/2026: Claude ☑  Gemini ☑
 Versione 1.4 approvata dal board il 16/11/2026: Claude ☑  Gemini ☑
 Versione 1.5 approvata dal board il 17/11/2026: Claude ☑  Gemini ☑
 Versione 1.6 approvata dal board il 17/11/2026: Claude ☑  Gemini ☑
@@ -379,3 +403,6 @@ Versione 1.7 approvata dal board il 17/11/2026: Claude ☑  Gemini ☑
 Versione 1.8 approvata dal board il 17/11/2026: Claude ☑  Gemini ☑
 Versione 1.9 approvata dal board il 19/11/2026: Claude ☑  Gemini ☑
 Versione 1.10 approvata dal board il 21/11/2026 (Allegato B chiuso il 30/11/2026): Claude ☑  Gemini ☑
+Versione 1.11 approvata dal board il 05/12/2026: Claude ☑  Gemini ☑
+Versione 1.12 approvata dal board l'08/12/2026: Claude ☑  Gemini ☑
+Versione 1.13 approvata dal board il 09/12/2026: Claude ☑  Gemini ☑
